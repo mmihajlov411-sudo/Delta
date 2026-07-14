@@ -41,7 +41,6 @@ The archived version of this project, including DOI and permanent citation, is a
 
 Maksim Mikhaylov
 
-Independent Researcher
 
 ## Status
 
